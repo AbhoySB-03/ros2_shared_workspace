@@ -1,3 +1,0 @@
-Instantiated with filepath=None->None, scale=[1.0, 1.0, 1.0], mesh=<bpy_struct, Mesh("Circle") at 0x79a3a4f1af20>, meshname=Circle, material=None, mesh_orientation=None
-->trying export of <bpy_struct, Mesh("Circle") at 0x79a3a4f1af20> to /home/abhoysb/phobos-models/quadcopter/meshes/stl/Circle.stl
-->wrote stl to /home/abhoysb/phobos-models/quadcopter/meshes/stl/Circle.stl from bpy_types.Mesh
