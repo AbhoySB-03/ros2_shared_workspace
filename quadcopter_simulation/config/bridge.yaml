@@ -1,0 +1,27 @@
+# Simulation clock (Gazebo -> ROS 2)
+- ros_topic_name: "/clock"
+  gz_topic_name: "/clock"
+  ros_type_name: "rosgraph_msgs/msg/Clock"
+  gz_type_name: "gz.msgs.Clock"
+  direction: GZ_TO_ROS
+
+# IMU sensor on base_link (Gazebo -> ROS 2)
+- ros_topic_name: "/x500/imu"
+  gz_topic_name: "/world/main_world/model/x500/link/base_link/sensor/imu_sensor/imu"
+  ros_type_name: "sensor_msgs/msg/Imu"
+  gz_type_name: "gz.msgs.IMU"
+  direction: GZ_TO_ROS
+
+# Motor speed actuator commands (ROS 2 -> Gazebo)
+- ros_topic_name: "/x500/command/motor_speed"
+  gz_topic_name: "/x500/command/motor_speed"
+  ros_type_name: "actuator_msgs/msg/Actuators"
+  gz_type_name: "gz.msgs.Actuators"
+  direction: ROS_TO_GZ
+
+  # Odometry: 3D position, orientation, and velocities (Gazebo -> ROS 2)
+- ros_topic_name: "/x500/odom"
+  gz_topic_name: "/x500/odometry"
+  ros_type_name: "nav_msgs/msg/Odometry"
+  gz_type_name: "gz.msgs.Odometry"
+  direction: GZ_TO_ROS
