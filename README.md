@@ -29,7 +29,7 @@ ros2 topic pub /x500/command/motor_speed actuator_msgs/msg/Actuators "velocity: 
 The above command sets all the rotor speeds to 800 rads/s
 
 ## Adding python executables
-Create any file <script_file_name>.py in the _scripts_ folder. Modify the _CMakeList.txt_ file and add the same file name under the section as showm below
+Create any file <script_file_name>.py in the _scripts_ folder. Modify the _CMakeList.txt_ file and add the same file name under the section as shown below
 ```
 install(
   PROGRAMS 
